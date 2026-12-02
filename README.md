@@ -1,5 +1,8 @@
 # WoW Nested
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/wow-nested/total?style=for-the-badge&logo=github&label=downloads&color=f59e0b)](https://github.com/MrHakan/wow-nested/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/wow-nested?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/wow-nested/releases/latest)
+
 WoW Nested is a portable Windows companion for the World of Warcraft: Forever character creator. It runs Battle.net and WoW on a separate Windows desktop and shows progress in a small window on your main desktop. It can start from the initial ruleset picker or from an existing character list.
 
 ## Getting started
